@@ -1,1 +1,27 @@
 /*  your css code here. If applicable */
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.form-group{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 90vw;
+    padding: 20px;
+}
+
+#submit{
+    background-color: #0D6EFD;
+    color: white;
+    width: fit-content;
+    border: none;
+}
+
+h1>span{
+    color: #0D6EFD;
+}
+
