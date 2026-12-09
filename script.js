@@ -5,7 +5,7 @@ const isbn = document.getElementById("isbn");
 const submit = document.getElementById("submit");
 const table = document.getElementById("table") ;
 const list = document.getElementById("book-list") ;
-const form = document.getElementById("form-group") ;
+const form = document.getElementsByClass("form-group") ;
 
 
 table.addEventListener("click" , function (e) {
