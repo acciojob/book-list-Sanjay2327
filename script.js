@@ -5,6 +5,8 @@ const isbn = document.getElementById("isbn");
 const submit = document.getElementById("submit");
 const table = document.getElementById("table") ;
 const list = document.getElementById("book-list") ;
+const form = document.getElementById("form-group") ;
+
 
 table.addEventListener("click" , function (e) {
     if(e.target.classList.contains("delete")){
@@ -23,5 +25,5 @@ function add(e) {
             </tr>`
 }
 
-submit.addEventListener("click", add) ;
+form-group.addEventListener("submit", add) ;
 
